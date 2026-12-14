@@ -99,7 +99,7 @@ portfolio/
 - Project cards show a **taped-in screenshot** when the project's `image` is set; without one the dashed slot stays empty. A detail page shows a **link chip only for a link that exists** (`links.live`, `links.github`) and nothing when there are none — no "after launch" / "later" placeholders (Kevin, Nov 3). Never invent either.
 - Salal (`--salal`) is never used for text under 24px — it fails contrast.
 - Huckleberry is 1.9:1 on the day desk: text and focus rings **on the desk** use `--desk-ink`.
-- Facts values use Special Elite at 0.88×; labels stay JetBrains Mono in huckleberry. Project detail paragraphs stay Newsreader.
+- Facts values use Special Elite at 0.88× **only where they're short typed facts** (the colophon's build notes); labels stay JetBrains Mono in huckleberry. Rows that run to sentences take `prose` on `FactsPanel` and render in Newsreader — the skills foundations do (Kevin, Dec 13). Project detail paragraphs stay Newsreader.
 - `--moss` (#3A5340 day / #9CBA9F night) is for skill chips only; contact links are `--ink` with an `--ink-soft` underline. Huckleberry stays the accent everywhere else, including the contents numbers.
 - Specimens are salal line work, except the skills-page beaver in `--walnut` (front-facing, upright, U-shaped paddle tail joined to the body).
 
@@ -244,6 +244,8 @@ If the DoD can't be met, don't check the box. Say what's blocking, what you trie
 
 **Resume, skills, real links** (branch `resume-skills`, Nov 3): `public/resume.pdf` added, so both buttons work; skill groups dropped their "used in" project lists (`usedIn` out of the schema); Computer science gained software engineering and agile software development, Teamwork leads with Scrum; Minced links to `minced.kevinpham.page` and has a card photo from its live hero; Economics lists all eight courses; placeholder link slots removed everywhere, so only real links show; the projects note no longer crosses the "Projects" title, and "start here" reaches the spine level with contents row 1.
 
-**Open:** the card's dashed "link" chip is the last placeholder (it can't be a real link — the card is already one). Nobody has read the resume PDF's text to check it against "no phone number anywhere".
+**Grammar pass** (branch `economics-minced-photo`, Dec 13): a friend's notes on the timeline applied (001–006 and 010 rewritten inside the 125-character limit), plus a copy lint across the projects and skills — missing full stops, broken parallels, `29×23px`, a real minus sign. The skills foundations left Special Elite for Newsreader ("too messy" — a display face was carrying 150-character sentences). The contact note now expands on user experience: "What I care about is how something feels to use: the small decisions that make people come back to it."
+
+**Open:** the card's dashed "link" chip is the last placeholder (it can't be a real link — the card is already one). Nobody has read the resume PDF's text to check it against "no phone number anywhere". **Timeline 008 still has no reason in it** ("Added a minor in mathematics to my degree" restates its title) — only Kevin can supply one. The colophon's first paragraph is still stale.
 
 **Next up: M3.1 — Accessibility pass.**

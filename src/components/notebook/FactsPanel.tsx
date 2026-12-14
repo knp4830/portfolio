@@ -12,10 +12,12 @@ type FactsPanelProps = {
   size?: "md" | "sm";
   /** Leave a blank ruled line between rows so the list fills the page. */
   spaced?: boolean;
+  /** Rows that run to sentences read as body text; short typed facts keep Special Elite. */
+  prose?: boolean;
   gap?: number;
 };
 
-export function FactsPanel({ facts, labelWidth, size = "md", spaced = false, gap = 16 }: FactsPanelProps) {
+export function FactsPanel({ facts, labelWidth, size = "md", spaced = false, prose = false, gap = 16 }: FactsPanelProps) {
   return (
     <dl className="flex flex-col">
       {facts.map((fact) => (
@@ -25,7 +27,7 @@ export function FactsPanel({ facts, labelWidth, size = "md", spaced = false, gap
           style={{ gridTemplateColumns: `${labelWidth}px minmax(0, 1fr)`, columnGap: gap }}
         >
           <dt className="type-label type-caps pt-[7px] text-huckleberry">{fact.label}</dt>
-          <dd className={size === "md" ? "type-semi" : "type-semi-sm"}>
+          <dd className={prose ? "type-body" : size === "md" ? "type-semi" : "type-semi-sm"}>
             {fact.value}
             {fact.reference && <span className="type-label text-ink-soft"> {fact.reference}</span>}
           </dd>

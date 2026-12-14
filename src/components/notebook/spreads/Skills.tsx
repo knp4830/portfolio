@@ -50,7 +50,7 @@ export function skillsSpread({ copy, skills }: SkillsProps): SpreadContent {
       <PageHeader label={copy.foundations.label} meta={copy.foundations.meta} />
       <h2 className="type-heading flex h-14 items-end pb-1.5">{copy.foundations.title}</h2>
       <div className="h-7" />
-      <FactsPanel facts={facts} labelWidth={112} spaced />
+      <FactsPanel facts={facts} labelWidth={112} spaced prose />
     </>
   );
 

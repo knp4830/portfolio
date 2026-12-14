@@ -570,3 +570,73 @@ that describe "before launch" are worth re-checking after launch.
   anchors can't nest — so it is decoration. Kevin's call whether it goes.
 - **I could not read the resume PDF's text** from here (no `pdftoppm`, and the text streams are
   compressed), so nobody has checked it against the site's "no phone number anywhere" rule.
+
+## Grammar pass (2026-12-13)
+
+A friend read the timeline and sent notes; this applies them, then lints the rest of the copy.
+
+### What the friend caught (timeline 001–006)
+- **"Graduated Kent-Meridian"** — the transitive use reads as informal. Now "Graduated from
+  Kent-Meridian High School", and 010 matches ("Graduated from NYU").
+- **An ambiguous "it"** in 002: "Chose it because it was the farthest thing from comfortable."
+  He read "it" as pediatrics; it meant NYU. Proof that it was ambiguous, so NYU is named:
+  "I chose NYU because it put me out of my comfort zone" (Kevin's wording, Dec 13).
+- **"pulled me back to engineering and math"** in 003 — "back" says he had been there before,
+  and he hadn't; he was pre-med. Now "pivoted me toward".
+- **"Built ReuMo's website"** in 004 overstated it: he was on the team. Now "Helped build …
+  We won a $20,000 VentureWell award."
+- **A fragment and a missing hyphen** in 005: "Front of house lead at a brand-new Paris
+  Baguette, part time." Now a full sentence, and "front-of-house" hyphenated as a compound
+  modifier.
+- **A list with no verb** in 006 ("A semester at NYU Madrid: another culture, …"). Now
+  "gave me another culture, …".
+
+Their rewrites ran 130–180 characters against a 125 limit, so each fix was reapplied inside the
+limit rather than pasted in. 004 then wrapped to three lines at its indent and broke the
+four-ruled-line rhythm; "The team won" → "We won" put it back to two — and reads better, since
+being on the team was the point of the correction.
+
+### What the lint found elsewhere
+- **Full stops missing** on PolyPaper's `oneLiner`, Role and Pipeline while their neighbours
+  had them.
+- **Minced's `oneLiner` ran two colons** and trailed off without a stop.
+- **A broken parallel** in Minced's Problem: "not everyone knows how to cook, what to cook, or
+  has time" — the third item doesn't take "knows". Now "knows how to cook, knows what to cook,
+  or has the time".
+- **A verb at the end of a list of nouns** in Nightside Atlas's Role: "… photo processing and
+  deploy" → "deployment".
+- **Typography**: `29x23px` → `29×23px`, and `-0.40%` → `−0.40%` (minus sign, not hyphen).
+- **Mixed nouns and gerunds** in the Product foundation; the stray "and" is gone.
+
+### Two more notes from the same read
+
+**"The font for your skills is too messy."** The foundations rows on p. 6 rendered in Special
+Elite — a distressed typewriter face the design assigned to *facts values*, meaning short typed
+entries like a version tag or a date range. Those rows have since grown into 150-character
+sentences, and a display face set as body copy is what "messy" was describing. `FactsPanel` now
+takes a `prose` prop; `Skills.tsx` passes it, so the values render in Newsreader (`type-body`),
+the same face the project pages use for paragraphs. The colophon keeps the typewriter face,
+where its values are still short. Line count is unchanged, so the spread still fits.
+
+This is a narrowing of the `CLAUDE.md` rule "Facts values use Special Elite at 0.88×": it holds
+for short typed facts; rows that run to sentences read as body text.
+
+**The contact note.** The friend's rewrite ("My current interests are in full-stack roles… I am
+enthusiastic about joining teams") dropped every contraction, while the next line on the same
+card is "I'm in Seattle for now" — two voices on one page. Their diagnosis was right, though:
+the old ending ("teams where how something feels matters as much as how it works") was clumsy.
+Kevin picked the version that expands on user experience, as the friend suggested:
+
+> I'm looking for full-stack roles, and I'm just as drawn to product and design engineering.
+> What I care about is how something feels to use: the small decisions that make people come
+> back to it.
+
+It runs four lines instead of three on the back cover; the note area has the room (it ends
+~220px above the marginalia).
+
+### Still open
+- **008 has no reason in it.** "Added a minor in mathematics to my degree" restates its own
+  title and says nothing. The friend asked why he added it; only Kevin can answer that.
+- **The colophon's first paragraph is still stale** (flagged since M1.2): "Every version is one
+  MDX file: the facts page renders from its frontmatter, the story from its body" describes the
+  eleven per-entry pages that rev 6 retired.
